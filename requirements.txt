@@ -1,8 +1,0 @@
-streamlit
-google-genai
-python-dotenv
-pandas
-plotly
-pydantic
-scikit-learn
-pytest
